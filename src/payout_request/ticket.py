@@ -1,2 +1,3 @@
 def open_ticket():
-    return "request.txt"
+    import os
+    return os.path.join(os.getcwd(), "request.txt")
